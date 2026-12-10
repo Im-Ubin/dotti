@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: ko-KR
+
+reviews:
+  profile: chill
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  auto_review:
+    enabled: true
+    drafts: false
+    # 기본 브랜치(dev) 외에 리뷰할 대상 브랜치
+    base_branches:
+      - main
+  path_filters:
+    - "!**/package-lock.json"
+    - "!gradle/wrapper/**"
+    - "!gradlew"
+    - "!gradlew.bat"
+  path_instructions:
+    - path: "src/main/**/*.java"
+      instructions: |
+        권한 체크(다른 그룹의 데이터 접근), 트랜잭션 경계, N+1 쿼리, 입력 검증을 중점적으로 본다.
+    - path: "src/main/resources/db/migration/**"
+      instructions: |
+        이미 적용된 마이그레이션 수정 여부, 데이터 손실 가능성, 인덱스 누락을 확인한다.
+    - path: "**/application*.yml"
+      instructions: |
+        비밀값이 하드코딩되지 않았는지(환경변수 사용 여부) 확인한다.
+    - path: ".github/workflows/**"
+      instructions: |
+        workflow 권한(permissions)이 최소인지, 외부 액션 사용이 안전한지 확인한다.
+
+chat:
+  auto_reply: true
