@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: dotti
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/dotti}
+    username: ${DB_USERNAME:dotti}
+    password: ${DB_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
