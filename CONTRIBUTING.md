@@ -40,6 +40,18 @@ feature/* ──PR (Squash merge)──▶ dev ──릴리스 PR (Merge commit)
 - 크기: 가능하면 리뷰할 코드 400줄 이하. 크면 나눈다.
 - 머지 조건: CI 통과 + CodeRabbit 리뷰 확인 + 리뷰어 승인.
 
+## 라벨
+| 종류 | 라벨 | 붙이는 곳 |
+|---|---|---|
+| 유형 | `feat`, `fix`, `refactor`, `test`, `docs`, `chore`, `ci` | PR (커밋 type과 같게, 1개) |
+| 이슈 유형 | `enhancement`(기능 요청), `bug`(버그 리포트) | 이슈 (템플릿이 자동으로 붙임) |
+| 영역 | `backend`(`src/`), `frontend`(`frontend/`), `infra`(CI·Docker·배포·저장소 설정) | PR, 이슈 (해당하는 것 모두) |
+| 기타 | `dependencies` | Dependabot PR |
+
+## 로드맵
+작업 진행 상황은 GitHub Project **Dotti 로드맵** 보드에서 관리한다 (Todo → In Progress → In Review → Done).
+이슈를 만들면 보드에 추가하고, PR이 머지되어 이슈가 닫히면 자동으로 Done으로 이동한다.
+
 ## 머지 방식
 | PR | 방식 | 이유 |
 |---|---|---|
