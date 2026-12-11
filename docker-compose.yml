@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: dotti
+      POSTGRES_USER: ${DB_USERNAME:-dotti}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?DB_PASSWORD is required (see .env.example)}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - dotti-db:/var/lib/postgresql/data
+
+volumes:
+  dotti-db:
