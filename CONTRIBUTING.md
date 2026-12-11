@@ -12,6 +12,7 @@ feature/* ──PR (Squash merge)──▶ dev ──릴리스 PR (Merge commit)
 |---|---|---|
 | `feature/<요약>` | 기능 개발 | `feature/kakao-login` |
 | `fix/<요약>` | 버그 수정 | `fix/event-timezone` |
+| `docs/<요약>` | 문서만 변경 | `docs/design-link` |
 
 ## 이슈
 - 기능은 **기능 요청**, 버그는 **버그 리포트** 템플릿으로 이슈를 만든다.
