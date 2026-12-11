@@ -23,7 +23,7 @@
 | 프론트엔드 | React 19, TypeScript, Vite |
 | AI | Claude API |
 | 테스트 / 린트 | JUnit 5, Testcontainers, Spotless / Vitest, ESLint |
-| CI / 리뷰 | GitHub Actions, CodeRabbit, Dependabot |
+| CI / 리뷰 | GitHub Actions, CodeRabbit |
 
 </br>
 
