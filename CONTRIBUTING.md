@@ -11,6 +11,7 @@ feature/* ──PR (Squash merge)──▶ dev ──릴리스 PR (Merge commit)
 | 브랜치 | 용도 | 예시 |
 |---|---|---|
 | `feature/<요약>` | 기능 개발 | `feature/kakao-login` |
+| `chore/<요약>` | 빌드·설정·의존성·저장소 설정 변경 | `chore/remove-dependabot` |
 | `fix/<요약>` | 버그 수정 | `fix/event-timezone` |
 | `docs/<요약>` | 문서만 변경 | `docs/design-link` |
 
@@ -48,7 +49,6 @@ feature/* ──PR (Squash merge)──▶ dev ──릴리스 PR (Merge commit)
 | 유형 | `feat`, `fix`, `refactor`, `test`, `docs`, `chore`, `ci` | PR (커밋 type과 같게, 1개) |
 | 이슈 유형 | `enhancement`(기능 요청), `bug`(버그 리포트) | 이슈 (템플릿이 자동으로 붙임) |
 | 영역 | `backend`(`src/`), `frontend`(`frontend/`), `infra`(CI·Docker·배포·저장소 설정) | PR, 이슈 (해당하는 것 모두) |
-| 기타 | `dependencies` | Dependabot PR |
 
 ## 로드맵
 작업 진행 상황은 GitHub Project **Dotti 로드맵** 보드에서 관리한다 (Todo → In Progress → In Review → Done).
