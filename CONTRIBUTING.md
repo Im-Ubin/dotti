@@ -38,6 +38,7 @@ feature/* ──PR (Squash merge)──▶ dev ──릴리스 PR (Merge commit)
 - 제목: 커밋과 같은 형식 (`feat: 카카오 로그인`). Squash merge 시 이 제목이 `dev`의 커밋 메시지가 된다.
 - 본문: [PR 템플릿](.github/pull_request_template.md)을 채운다. 연결 이슈, 변경 요약, 리뷰 포인트, 설정 변경 설명, 테스트 결과, 확인이 필요한 점.
 - 크기: 가능하면 리뷰할 코드 400줄 이하. 크면 나눈다.
+- Assignee: PR·이슈 모두 담당자(`Im-Ubin`)를 지정한다.
 - 머지 조건: CI 통과 + CodeRabbit 리뷰 확인 + 리뷰어 승인.
 
 ## 라벨
